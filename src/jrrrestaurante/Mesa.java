@@ -50,8 +50,7 @@ public class Mesa {
     }
 
     private boolean insertaComanda(Comanda pedido) {
-
-        return false;
+        return this.comandas.contains(pedido.getCodigo());
 
     }
 
@@ -66,19 +65,29 @@ public class Mesa {
     }
 
     private float precioTotal() {
-
+int total=0;
+        for (Comanda c : comandas) 
+             if(carta.contains(c.getCodigo())){
+                 for (int i = c.getCantidad(); i !=0; i--) {
+                     
+                 }
+             }
+        
+ {
+        
         return 0;
 
+    }
     }
 
     private void verComanda() {
         for (Comanda c : comandas) {
-            System.out.println(   c.toString() );
+            System.out.println(c.toString());
         }
     }
 
     private void ticket() {
-        
+
     }
 
     @Override
@@ -88,7 +97,7 @@ public class Mesa {
         sb.append("").append(numero);
         sb.append("").append(comensales);
         sb.append("").append(comandas);
-        sb.append('}');
+
         return sb.toString();
     }
 }

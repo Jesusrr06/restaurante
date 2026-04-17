@@ -10,9 +10,9 @@ package jrrrestaurante;
  */
 public class Comanda {
   private  String codigo;
-  private  String cantidad;
+  private  int cantidad;
 
-    public Comanda(String codigo, String cantidad) {
+    public Comanda(String codigo, int cantidad) {
         this.codigo = codigo;
         this.cantidad = cantidad;
     }
@@ -21,7 +21,7 @@ public class Comanda {
         return codigo;
     }
 
-    public String getCantidad() {
+    public int getCantidad() {
         return cantidad;
     }
 
@@ -30,8 +30,8 @@ public class Comanda {
         StringBuilder sb = new StringBuilder();
         sb.append("Comanda{");
         sb.append("codigo=").append(codigo);
-        sb.append(", cantidad=").append(cantidad);
-        sb.append('}');
+        sb.append("").append(cantidad);
+       
         return sb.toString();
     }
   
